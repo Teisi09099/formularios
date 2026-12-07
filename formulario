@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sugerencias para la Página</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0d1117;
+color:white;
+line-height:1.6;
+}
+
+header{
+padding:80px 20px;
+text-align:center;
+background:linear-gradient(
+rgba(0,0,0,.6),
+rgba(0,0,0,.8)
+),
+url('https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1600');
+background-size:cover;
+background-position:center;
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+header p{
+max-width:700px;
+margin:auto;
+font-size:1.1rem;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:30px auto;
+}
+
+.form-box{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.1);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+.section{
+margin-top:35px;
+}
+
+.section h2{
+margin-bottom:15px;
+color:#7dd3fc;
+}
+
+label{
+display:block;
+margin-top:15px;
+margin-bottom:5px;
+font-weight:600;
+}
+
+input,
+textarea,
+select{
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+background:rgba(255,255,255,.08);
+color:white;
+}
+
+textarea{
+min-height:120px;
+resize:vertical;
+}
+
+input::placeholder,
+textarea::placeholder{
+color:#ccc;
+}
+
+.checkbox{
+margin:10px 0;
+}
+
+.checkbox input{
+width:auto;
+margin-right:8px;
+}
+
+.radio{
+margin:10px 0;
+}
+
+.radio input{
+width:auto;
+margin-right:8px;
+}
+
+button{
+margin-top:35px;
+width:100%;
+padding:15px;
+font-size:18px;
+font-weight:bold;
+border:none;
+border-radius:12px;
+cursor:pointer;
+background:#38bdf8;
+color:black;
+}
+
+button:hover{
+background:#7dd3fc;
+}
+
+footer{
+margin-top:40px;
+padding:25px;
+text-align:center;
+color:#999;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>🚀 Ayúdame a Mejorar la Página</h1>
+<p>
+Tu opinión es importante. Cuéntame qué te gustaría agregar,
+mejorar o cambiar para crear la mejor experiencia posible.
+</p>
+</header>
+
+<div class="container">
+
+<div class="form-box">
+
+<form action="https://formsubmit.co/teisirivass@gmail.com" method="POST">
+
+<input type="hidden" name="_subject" value="Nueva sugerencia para la página">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+
+<div class="section">
+<h2>👤 Información General</h2>
+
+<label>Nombre o usuario</label>
+<input type="text" name="usuario">
+
+<label>Correo electrónico (opcional)</label>
+<input type="email" name="correo">
+
+<label>País</label>
+<input type="text" name="pais">
+
+<label>Ciudad</label>
+<input type="text" name="ciudad">
+
+<label>Edad</label>
+<input type="number" name="edad">
+</div>
+
+<div class="section">
+<h2>💡 Ideas para la Página</h2>
+
+<label>¿Qué te gustaría agregar?</label>
+<textarea name="idea_principal" required></textarea>
+
+<label>¿Qué función deseas ver?</label>
+<textarea name="funcion_deseada"></textarea>
+
+<label>¿Qué mejorarías?</label>
+<textarea name="mejora"></textarea>
+
+<label>¿Qué contenido debería mostrarse primero?</label>
+<select name="contenido">
+<option>Noticias</option>
+<option>Galería</option>
+<option>Publicaciones</option>
+<option>Comunidad</option>
+<option>Chat</option>
+<option>Música</option>
+</select>
+</div>
+
+<div class="section">
+<h2>🔥 Función Más Importante</h2>
+
+<div class="radio">
+<input type="radio" name="prioridad" value="Chat">
+Chat en tiempo real
+</div>
+
+<div class="radio">
+<input type="radio" name="prioridad" value="Cartas">
+Cartas privadas
+</div>
+
+<div class="radio">
+<input type="radio" name="prioridad" value="Foro">
+Foro comunitario
+</div>
+
+<div class="radio">
+<input type="radio" name="prioridad" value="Perfiles">
+Perfiles personalizados
+</div>
+
+<div class="radio">
+<input type="radio" name="prioridad" value="Musica">
+Música integrada
+</div>
+</div>
+
+<div class="section">
+<h2>🌎 Comunidad</h2>
+
+<div class="checkbox">
+<input type="checkbox" name="chat">
+Chat en tiempo real
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="cartas">
+Cartas entre usuarios
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="publicaciones">
+Publicaciones
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="comentarios">
+Comentarios
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="seguidores">
+Seguidores
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="perfiles">
+Perfiles personalizados
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="eventos">
+Eventos
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="notificaciones">
+Notificaciones
+</div>
+</div>
+
+<div class="section">
+<h2>🎨 Diseño</h2>
+
+<label>Estilo visual favorito</label>
+<select name="estilo">
+<option>Minimalista</option>
+<option>Moderno</option>
+<option>Oscuro</option>
+<option>Elegante</option>
+<option>Futurista</option>
+</select>
+
+<label>Color principal sugerido</label>
+<input type="color" name="color_principal">
+
+<label>Color secundario sugerido</label>
+<input type="color" name="color_secundario">
+
+<label>Describe cómo debería verse la página</label>
+<textarea name="descripcion_diseno"></textarea>
+</div>
+
+<div class="section">
+<h2>📱 Redes Sociales</h2>
+
+<label>¿Desde dónde llegaste?</label>
+
+<select name="origen">
+<option>TikTok</option>
+<option>Instagram</option>
+<option>Facebook</option>
+<option>YouTube</option>
+<option>X</option>
+<option>Google</option>
+<option>Amigo</option>
+</select>
+</div>
+
+<div class="section">
+<h2>🏆 Sistema de Comunidad</h2>
+
+<div class="checkbox">
+<input type="checkbox" name="logros">
+Sistema de logros
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="niveles">
+Niveles de usuario
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="insignias">
+Insignias
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="ranking">
+Ranking
+</div>
+</div>
+
+<div class="section">
+<h2>📊 Calificación</h2>
+
+<label>¿Qué tan buena te parece esta idea?</label>
+
+<input
+type="range"
+name="calificacion"
+min="1"
+max="10"
+value="5">
+</div>
+
+<div class="section">
+<h2>🐞 Reporte de Errores</h2>
+
+<label>¿Encontraste algún problema?</label>
+
+<textarea name="errores"></textarea>
+
+<label>Navegador utilizado</label>
+
+<select name="navegador">
+<option>Chrome</option>
+<option>Edge</option>
+<option>Firefox</option>
+<option>Safari</option>
+<option>Otro</option>
+</select>
+
+<label>Dispositivo</label>
+
+<select name="dispositivo">
+<option>PC</option>
+<option>Móvil</option>
+<option>Tablet</option>
+</select>
+</div>
+
+<div class="section">
+<h2>🚀 Funciones Futuras</h2>
+
+<div class="checkbox">
+<input type="checkbox" name="streams">
+Streams
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="podcast">
+Podcast
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="blog">
+Blog comunitario
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="marketplace">
+Marketplace
+</div>
+
+<div class="checkbox">
+<input type="checkbox" name="videollamadas">
+Videollamadas
+</div>
+</div>
+
+<div class="section">
+<h2>🔗 Referencias</h2>
+
+<label>¿Qué página te gusta como ejemplo?</label>
+
+<input
+type="url"
+name="pagina_referencia"
+placeholder="https://">
+
+<label>¿Por qué te gusta?</label>
+
+<textarea name="porque_referencia"></textarea>
+</div>
+
+<div class="section">
+<h2>💡 Tu Mejor Idea</h2>
+
+<label>
+Si solo pudiera agregar UNA cosa,
+¿qué debería ser?
+</label>
+
+<textarea
+name="idea_estrella"
+required></textarea>
+</div>
+
+<div class="section">
+<h2>📝 Comentarios Finales</h2>
+
+<textarea
+name="comentarios"
+placeholder="Escribe cualquier sugerencia adicional">
+</textarea>
+</div>
+
+<button type="submit">
+🚀 Enviar Sugerencia
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+Desarrollado para recopilar sugerencias de la comunidad.
+</footer>
+
+</body>
+</html>
